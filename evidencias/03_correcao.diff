@@ -1,0 +1,11 @@
+--- biblioteca.py-inicial
++++ biblioteca.py-final
+@@ -76,7 +76,7 @@
+                 raise ValueError('Livro não encontrado.')
+             ativos = c.execute('SELECT COUNT(*) FROM emprestimos WHERE livro = ? AND devolucao IS NULL',
+                                (emprestimo.livro,)).fetchone()[0]
+-            # Primeira implementação: validação de disponibilidade ainda ausente.
++            verificar_disponibilidade(livro["total"] - ativos)
+             return c.execute('INSERT INTO emprestimos(livro, leitor, retirada) VALUES (?, ?, ?)',
+                              (emprestimo.livro, emprestimo.leitor, date.today().isoformat())).lastrowid
+ 

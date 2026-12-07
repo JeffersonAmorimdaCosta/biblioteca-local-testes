@@ -1,0 +1,16 @@
+test_I01_cadastro_persistente (test_integracao.TestIntegracao.test_I01_cadastro_persistente) ... ok
+test_I02_emprestimo_e_devolucao (test_integracao.TestIntegracao.test_I02_emprestimo_e_devolucao) ... ok
+test_I03_bloqueio_sem_exemplares (test_integracao.TestIntegracao.test_I03_bloqueio_sem_exemplares) ... ok
+test_I04_devolucao_duplicada (test_integracao.TestIntegracao.test_I04_devolucao_duplicada) ... ok
+test_I05_codigo_duplicado (test_integracao.TestIntegracao.test_I05_codigo_duplicado) ... ok
+test_U01_livro_valido (test_unitarios.TestUnitarios.test_U01_livro_valido) ... ok
+test_U02_titulo_vazio (test_unitarios.TestUnitarios.test_U02_titulo_vazio) ... ok
+test_U03_quantidade_zero (test_unitarios.TestUnitarios.test_U03_quantidade_zero) ... ok
+test_U04_leitor_vazio (test_unitarios.TestUnitarios.test_U04_leitor_vazio) ... ok
+test_U05_disponivel (test_unitarios.TestUnitarios.test_U05_disponivel) ... ok
+test_U06_indisponivel (test_unitarios.TestUnitarios.test_U06_indisponivel) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.034s
+
+OK

@@ -1,0 +1,13 @@
+digraph UML {
+ graph [rankdir=TB, bgcolor="white", nodesep=.35, ranksep=.55, pad=.1];
+ node [shape=record, fontname="DejaVu Sans", fontsize=12, color="#303030", style=filled, fillcolor="#f4f6f8"];
+ edge [fontname="DejaVu Sans", fontsize=10, color="#303030"];
+ Biblioteca [label="{Biblioteca|+ repositorio: RepositorioSQLite|+ cadastrar(livro)\l+ emprestar(emprestimo): int\l+ devolver(id)\l+ listar_livros(): list\l+ listar_emprestimos(): list\l}"];
+ Livro [label="{Livro|+ codigo: str\l+ titulo: str\l+ total: int\l|+ validar()\l}"];
+ Emprestimo [label="{Emprestimo|+ livro: str\l+ leitor: str\l|+ validar()\l}"];
+ RepositorioSQLite [label="{RepositorioSQLite|+ caminho|+ conectar(): Connection\l}"];
+ Biblioteca -> RepositorioSQLite [label="usa 1", arrowhead=vee];
+ Biblioteca -> Livro [style=dashed, label="recebe", arrowhead=vee];
+ Biblioteca -> Emprestimo [style=dashed, label="recebe", arrowhead=vee];
+ Emprestimo -> Livro [taillabel="0..*", headlabel="1", arrowhead=none];
+}
