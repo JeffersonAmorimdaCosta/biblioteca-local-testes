@@ -15,7 +15,8 @@ class TestIntegracao(unittest.TestCase):
 
     def test_I01_cadastro_persistente(self):
         outro = Biblioteca(RepositorioSQLite(self.db))
-        self.assertEqual(outro.listar_livros(), [dict(codigo='L1', titulo='Algoritmos', total=1, disponiveis=1)])
+        esperado = [dict(codigo='L1', titulo='Algoritmos', total=1, disponiveis=1)]
+        self.assertEqual(outro.listar_livros(), esperado)
 
     def test_I02_emprestimo_e_devolucao(self):
         id_ = self.b.emprestar(Emprestimo('L1', 'FICT-01'))
